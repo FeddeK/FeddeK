@@ -18,7 +18,7 @@
 - Building a **top-down pixel art zombie game** (Vampire Survivors × L4D vibes)  
 - Working on a **flow field system** for thousands of enemies  
 - Learning **pixel art**
-- keeping my REPOs private for now.
+- keeping my projects private for now.
 ---
 
 ### 🎵 Music
