@@ -3,8 +3,8 @@
 
 ---
 
-### ⚙️ Tech Stack
-<p>
+## ⚙️ Tech Stack
+<p align="center">
   <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -14,24 +14,27 @@
 
 ---
 
-### 🎮 Game Dev
+## 🎮 Game Dev
 - Building a **top-down pixel art zombie game** (Vampire Survivors × L4D vibes)  
-- Working on a **flow field system** for thousands of enemies  
-- Learning **pixel art**
-- keeping my projects private for now.
----
-
-### 🎵 Music
-Ableton 11 • Lounge Lizard • Deep, moody pads • Progressive house vibes
+- Developing a **flow field** to control thousands of enemies  
+- Studying **pixel art**  
+- Keeping most projects private (for now)
 
 ---
 
-### 📊 Data Engineering
-I currently design and maintain data platforms using Python, dbt, AWS, and Redshift.
+## 🎵 Music
+Ableton 11 • Lounge Lizard • Deep atmospheric pads • Progressive house vibes  
+🎧 **SoundCloud:** [soundcloud.com/yeanling](https://soundcloud.com/yeanling)
+
+---
+
+## 📊 Data Engineering
+I design and maintain scalable data platforms using **Python**, **dbt**, **AWS**, and **Redshift**.
 
 ---
 
 <p align="center">Thanks for stopping by 👋</p>
 
-
--> [Sell the dip and buy our NFTS!](https://opensea.io/collection/come-on-sheeple)
+<p align="center">
+  👉 <a href="https://opensea.io/collection/come-on-sheeple"><strong>Sell the dip and buy our NFTs!</strong></a>
+</p>
