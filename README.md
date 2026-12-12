@@ -43,7 +43,6 @@ By day I design and run data platforms that scale.
 ![Databricks](https://img.shields.io/badge/Databricks-111111?style=flat-square&logo=databricks&logoColor=b6ff3b)
 ![AWS](https://img.shields.io/badge/AWS-111111?style=flat-square&logo=amazonwebservices&logoColor=b6ff3b)
 ![Redshift](https://img.shields.io/badge/Redshift-111111?style=flat-square&logo=amazonredshift&logoColor=b6ff3b)
-![Rust](https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=b6ff3b)
 
 ## `CH 03` &nbsp;Game dev
 
